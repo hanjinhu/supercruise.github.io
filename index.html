@@ -637,6 +637,8 @@
       section {
         margin-bottom: 16px !important;
         page-break-inside: avoid;
+        opacity: 1 !important;
+        transform: none !important;
       }
 
       h2 {
@@ -1007,6 +1009,28 @@
     .focus-grid li { font-size: 0.92rem; color: var(--text-medium); line-height: 1.55; margin-bottom: 10px; }
     @media (max-width: 900px) { .focus-grid { grid-template-columns: 1fr; } }
     @media print { .focus-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; } }
+
+    /* Compact credentials */
+    .cred-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .cred { padding: 14px 20px; border-top: 1px solid var(--border-light); }
+    .cred:nth-child(-n+2) { border-top: none; }
+    .cred:nth-child(odd) { border-right: 1px solid var(--border-light); }
+    .cred strong { display: block; font-size: 0.98rem; font-weight: 600; color: var(--text-dark); }
+    .cred span { display: block; font-size: 0.88rem; color: var(--text-light); margin-top: 2px; }
+    @media (max-width: 768px) {
+      .cred-list { grid-template-columns: 1fr; }
+      .cred, .cred:nth-child(odd) { border-right: none; border-top: 1px solid var(--border-light); }
+      .cred:first-child { border-top: none; }
+    }
+    @media print { .cred-list { border: 1px solid #ccc !important; } .cred { border-color: #ddd !important; } }
   </style>
   <noscript><style>section { opacity: 1; transform: none; }</style></noscript>
 </head>
@@ -1156,12 +1180,14 @@
 
     <section id="credentials">
       <h2>Credentials & Certifications</h2>
-      <div class="item"><strong>Professional Engineer (P.E.)</strong> — Civil/Structural: Pennsylvania, New Hampshire, South Carolina</div>
-      <div class="item"><strong>Bentley Accredited iTwin Developer</strong></div>
-      <div class="item"><strong>Deep Learning Specialization</strong></div>
-      <div class="item"><strong>Professional Scrum Master™ I (PSM I)</strong></div>
-      <div class="item"><strong>Model Context Protocol</strong> — Introduction and Advanced Topics; Introduction to agent skills (certificates of completion)</div>
-      <div class="item"><strong>LEED Green Associate</strong></div>
+      <div class="cred-list">
+        <div class="cred"><strong>Professional Engineer (P.E.)</strong><span>PA, NH and SC, Civil/Structural</span></div>
+        <div class="cred"><strong>Bentley Accredited iTwin Developer</strong></div>
+        <div class="cred"><strong>Deep Learning Specialization</strong></div>
+        <div class="cred"><strong>Professional Scrum Master™ I (PSM I)</strong></div>
+        <div class="cred"><strong>Model Context Protocol</strong><span>Introduction, Advanced Topics, and agent skills</span></div>
+        <div class="cred"><strong>LEED Green Associate</strong></div>
+      </div>
     </section>
 
     <section id="education">
