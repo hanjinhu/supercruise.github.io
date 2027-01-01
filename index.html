@@ -3,16 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hanjin Hu, Ph.D., P.E. — Civil engineer specializing in BIM, digital twins, AI for infrastructure, and bridge engineering. Technical Manager at Michael Baker International." />
+  <meta name="description" content="Hanjin Hu, Ph.D., P.E. Bridge engineer and developer working on digital delivery (IFC, openBIM) and AI in AEC. Technical Manager at Michael Baker International." />
+  <link rel="canonical" href="https://www.hanjinhu.com/" />
   <meta property="og:title" content="Hanjin Hu, Ph.D., P.E." />
-  <meta property="og:description" content="Civil engineer specializing in BIM, digital twins, AI for infrastructure, and bridge engineering. 20+ years of experience bridging research and practice." />
+  <meta property="og:description" content="Bridge engineer and developer working on digital delivery (IFC, openBIM) and AI in AEC." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://supercruise.github.io" />
-  <meta property="og:image" content="https://media.licdn.com/dms/image/v2/C4E03AQEdoH_vG4hmyQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1573667440523?e=2147483647&v=beta&t=cRfCxJHSwGq2ZF71v5vrOkkhE_x3KSxZ-ldNjWx6Xgs" />
+  <meta property="og:url" content="https://www.hanjinhu.com/" />
+  <meta property="og:image" content="https://www.hanjinhu.com/images/hanjin-hu.jpg" />
   <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content="https://www.hanjinhu.com/images/hanjin-hu.jpg" />
   <meta name="twitter:title" content="Hanjin Hu, Ph.D., P.E." />
-  <meta name="twitter:description" content="Civil engineer specializing in BIM, digital twins, AI for infrastructure, and bridge engineering." />
+  <meta name="twitter:description" content="Bridge engineer and developer working on digital delivery (IFC, openBIM) and AI in AEC." />
   <title>Hanjin Hu, Ph.D., P.E.</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://www.hanjinhu.com/#person",
+    "name": "Hanjin Hu",
+    "honorificSuffix": "Ph.D., P.E.",
+    "url": "https://www.hanjinhu.com/",
+    "image": "https://www.hanjinhu.com/images/hanjin-hu.jpg",
+    "jobTitle": "Technical Manager",
+    "description": "Bridge engineer and developer working on digital delivery (IFC, openBIM) and AI in AEC.",
+    "worksFor": { "@type": "Organization", "name": "Michael Baker International" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Pittsburgh", "addressRegion": "PA", "addressCountry": "US" },
+    "knowsLanguage": ["en", "zh"],
+    "sameAs": [
+      "https://www.linkedin.com/in/hanjinhu"
+    ],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "State University of New York at Buffalo" },
+      { "@type": "CollegeOrUniversity", "name": "Tongji University" }
+    ],
+    "knowsAbout": [
+      "Industry Foundation Classes (IFC)",
+      "openBIM",
+      "Information Delivery Specification (IDS)",
+      "Bridge information modeling",
+      "AASHTOWare Bridge Design and Rating (BrDR)",
+      "Bridge load rating",
+      "Model Context Protocol",
+      "AI agents in architecture, engineering and construction",
+      "Digital twins"
+    ],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "Professional Engineer (Civil/Structural), Pennsylvania" },
+      { "@type": "EducationalOccupationalCredential", "name": "Professional Engineer (Civil/Structural), New Hampshire" },
+      { "@type": "EducationalOccupationalCredential", "name": "Professional Engineer (Civil/Structural), South Carolina" },
+      { "@type": "EducationalOccupationalCredential", "name": "LEED Green Associate" },
+      { "@type": "EducationalOccupationalCredential", "name": "Professional Scrum Master I (PSM I)" }
+    ],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "buildingSMART USA Technical Committee",
+      "url": "https://www.buildingsmart.us/technical-committee"
+    }
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,sans-serif' font-weight='700' font-size='28' fill='white'%3EHH%3C/text%3E%3C/svg%3E" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -300,68 +348,7 @@
       transform: rotate(30deg);
     }
 
-    /* Stat Highlights */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-      margin-bottom: 28px;
-    }
-    
-    .stat-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 24px 16px;
-      text-align: center;
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-    
-    .stat-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--primary), var(--primary-light));
-      transform: scaleX(0);
-      transition: transform 0.3s ease;
-    }
-    
-    .stat-card:hover::before {
-      transform: scaleX(1);
-    }
-    
-    .stat-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-lg);
-    }
-    
-    .stat-number {
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--primary);
-      display: block;
-      line-height: 1.2;
-    }
-    
-    .stat-label {
-      font-size: 0.85rem;
-      color: var(--text-light);
-      font-weight: 500;
-      margin-top: 6px;
-      display: block;
-    }
-    
     @media (max-width: 768px) {
-      .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-      }
-      
       .sticky-nav a:not(.nav-name) {
         font-size: 0.8rem;
         padding: 6px 10px;
@@ -373,19 +360,6 @@
     }
     
     @media (max-width: 480px) {
-      .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-      }
-      
-      .stat-number {
-        font-size: 1.5rem;
-      }
-      
-      .stat-card {
-        padding: 18px 12px;
-      }
-      
       .sticky-nav a:not(.nav-name) {
         font-size: 0.75rem;
         padding: 5px 8px;
@@ -665,6 +639,8 @@
       section {
         margin-bottom: 16px !important;
         page-break-inside: avoid;
+        opacity: 1 !important;
+        transform: none !important;
       }
 
       h2 {
@@ -677,26 +653,6 @@
 
       h2::before {
         background: #000 !important;
-      }
-
-      .stats-grid {
-        grid-template-columns: repeat(4, 1fr) !important;
-        gap: 10px !important;
-        margin-bottom: 12px !important;
-      }
-
-      .stat-card {
-        border: 1px solid #ccc !important;
-        padding: 10px 8px !important;
-      }
-
-      .stat-number {
-        font-size: 14pt !important;
-        color: #000 !important;
-      }
-
-      .stat-label {
-        font-size: 8pt !important;
       }
 
       .tags {
@@ -765,160 +721,7 @@
         font-weight: normal;
       }
     }
-  </style>
-</head>
-<body>
-  <!-- Sticky Navigation -->
-  <nav class="sticky-nav" id="stickyNav">
-    <span class="nav-name">Hanjin Hu</span>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#credentials">Credentials</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
-    <button class="dark-toggle" id="navDarkToggle" aria-label="Toggle dark mode">
-      <i class="fas fa-moon"></i>
-    </button>
-  </nav>
 
-  <header>
-    <button class="header-dark-toggle" id="headerDarkToggle" aria-label="Toggle dark mode">
-      <i class="fas fa-moon"></i>
-    </button>
-    <div class="header-bg">
-      <img class="avatar" src="https://media.licdn.com/dms/image/v2/C4E03AQEdoH_vG4hmyQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1573667440523?e=2147483647&v=beta&t=cRfCxJHSwGq2ZF71v5vrOkkhE_x3KSxZ-ldNjWx6Xgs" alt="Hanjin Hu headshot" />
-      <div class="header-content">
-        <h1>Hanjin Hu, Ph.D., P.E.</h1>
-        <p class="title">Technical Manager, Michael Baker International</p>
-        <p class="current">Currently working on: Digital Delivery, BIM for Bridges & Infrastructure, Digital Twins, AI for Civil Engineering</p>
-        <div class="links">
-          <a href="https://www.linkedin.com/in/hanjinhu" target="_blank">
-            <i class="fab fa-linkedin"></i> LinkedIn
-          </a>
-          <a href="mailto:hanjin.hu@hotmail.com">
-            <i class="fas fa-envelope"></i> Email
-          </a>
-          <a href="https://github.com/hanjinhu" target="_blank">
-            <i class="fab fa-github"></i> GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <div class="stats-grid">
-        <div class="stat-card">
-          <span class="stat-number">20+</span>
-          <span class="stat-label">Years Experience</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">Ph.D.</span>
-          <span class="stat-label">Civil Engineering</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">P.E.</span>
-          <span class="stat-label">Licensed in 2 States</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">BIM</span>
-          <span class="stat-label">Expert</span>
-        </div>
-      </div>
-      <p>
-        I am a civil engineer specializing in Building Information Modeling (BIM), digital transformation, and AI for infrastructure. My work bridges research and practice, from developing open data exchange standards to leading technology adoption across complex infrastructure programs. I am passionate about leveraging digital solutions to build tomorrow’s infrastructure.
-      </p>
-    </section>
-
-    <section id="skills">
-      <h2>Skills & Tools</h2>
-      <div class="tags">
-        <span>BIM</span><span>IFC</span><span>AI/ML</span><span>AWS</span><span>Azure</span><span>C#</span><span>.NET</span><span>Python</span><span>SQL Server</span><span>MySQL</span><span>PostgreSQL</span><span>Databricks</span><span>Docker</span><span>Kubernetes</span><span>iTwin</span><span>ArcGIS</span><span>REST API</span>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Work Experience</h2>
-      <div class="timeline">
-        <div class="item">
-          <strong>Technical Manager - Digital Solutions</strong> — Michael Baker International<br />
-          <span class="exp-date">Nov 2024 – Present, Pittsburgh, PA</span><br />
-          Contributing to projects focused on BIM, software development, and digital delivery for bridge and infrastructure projects. Leading technology adoption, supporting project management, and delivering innovative solutions for clients such as PennDOT.
-        </div>
-        <div class="item">
-          <strong>Technical Manager - Climate Risk Modeling</strong> — PwC<br />
-          <span class="exp-date">Sep 2023 – Oct 2024, Pittsburgh, PA</span><br />
-          Led advanced data analysis and network optimization for climate risk and infrastructure resilience. Developed digital twins, conducted risk assessments, and modeled supply chain networks using ArcGIS and graph algorithms.
-        </div>
-        <div class="item">
-          <strong>Technical Manager – Software for Infrastructure</strong> — Michael Baker International<br />
-          <span class="exp-date">May 2023 – Sep 2023, Pittsburgh, PA</span><br />
-          Developed software products for engineering clients (FHWA, state DOTs), designed cloud-based architectures, optimized algorithms, and supervised junior team members.
-        </div>
-        <div class="item">
-          <strong>Senior Software Engineer – Bridge</strong> — Michael Baker International<br />
-          <span class="exp-date">Jan 2018 – Apr 2023, Pittsburgh, PA</span><br />
-          Developed engineering software, provided technical solutions, and improved efficiency and quality for bridge projects.
-        </div>
-        <div class="item">
-          <strong>Software Engineer – Bridge</strong> — Michael Baker International<br />
-          <span class="exp-date">Feb 2014 – Dec 2017, Pittsburgh, PA</span><br />
-          Developed 3D non-linear FEA engines, APIs, and analysis modules for AASHTOWare Bridge Design and Rating (BrDR).
-        </div>
-        <div class="item">
-          <strong>Research Project Assistant</strong> — University at Buffalo<br />
-          <span class="exp-date">Jan 2008 – Jan 2014, Buffalo, NY</span><br />
-          Created BIM models for bridges, developed data exchange protocols, and conducted seismic design and analysis for highway bridges.
-        </div>
-        <div class="item">
-          <strong>Bridge Engineer (Intern)</strong> — New York State Department of Transportation<br />
-          <span class="exp-date">Jul 2012 – Aug 2012, Buffalo, NY</span><br />
-          Analyzed and designed highway bridges, performed load ratings, and created 3D bridge models for visualization and contract drawings.
-        </div>
-        <div class="item">
-          <strong>Structural Engineer</strong> — Shenzhen Institute of Building Research<br />
-          <span class="exp-date">Jul 2004 – Apr 2007, Shenzhen, China</span><br />
-          Designed 20+ building projects, analyzed structures, produced design reports, and managed project schedules and cost estimates.
-        </div>
-      </div>
-    </section>
-
-    <section id="credentials">
-      <h2>Credentials & Certifications</h2>
-      <div class="item"><strong>Professional Engineer (P.E.)</strong> — New Hampshire (License #14109), South Carolina (License #37404)</div>
-      <div class="item"><strong>Bentley Accredited iTwin Developer</strong></div>
-      <div class="item"><strong>LEED Green Associate</strong></div>
-      <div class="item"><strong>Deep Learning Specialization</strong></div>
-      <div class="item"><strong>Professional Scrum Master™ I (PSM I)</strong></div>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="item"><strong>Ph.D., Civil Engineering</strong> — State University of New York at Buffalo (2010–2014)</div>
-      <div class="item"><strong>M.S., Civil Engineering</strong> — State University of New York at Buffalo (2007–2010)</div>
-      <div class="item"><strong>B.Eng., Civil Engineering</strong> — Tongji University (2000–2004)</div>
-      <div class="item"><strong>Computer Science Program</strong> — University of Illinois at Urbana-Champaign (2017-2018)</div>
-    </section>
-
-    <section id="publications">
-      <h2>Selected Publications</h2>
-      <div class="item">
-        <strong><a href="https://doi.org/10.1016/j.autcon.2018.10.012" target="_blank">BIM for Transportation Infrastructure — Literature Review, Applications, Challenges, and Recommendations</a></strong>
-        <span>Automation in Construction, 2018</span>
-      </div>
-      <div class="item">
-        <strong><a href="https://doi.org/10.3141/2456-10" target="_blank">Development of Alignment-Based Parametric Data Exchange Schema for Bridge Geometry</a></strong>
-        <span>Transportation Research Record, 2014</span>
-      </div>
-      <div class="item">
-        <strong><a href="https://scholar.google.com/scholar?cluster=1234567890" target="_blank">BrIM for Project Delivery and the Life-Cycle: State of the Art</a></strong>
-        <span>Bridge Structures, 2009</span>
-      </div>
-    </section>
-  <style>
     .header-bg {
       position: relative;
       padding: 80px 24px 60px;
@@ -1126,7 +929,294 @@
         font-size: 0.85rem;
       }
     }
+
+    /* Primary call to action */
+    .header-content .links a.cta {
+      background: #fff;
+      color: #4c3a9e;
+      border-color: #fff;
+      font-weight: 600;
+    }
+    .header-content .links a.cta:hover { background: #f1f5f9; color: #3b2d80; }
+
+    /* Evidence */
+    .lede { margin-bottom: 20px; }
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .evidence-grid .item { margin-bottom: 0; }
+    .evidence-grid .item p { font-size: 0.95rem; line-height: 1.6; }
+    .evidence-grid .item .ev-link { display: inline-block; margin-top: 10px; font-weight: 500; font-size: 0.9rem; }
+
+    /* One line career */
+    .career-line {
+      list-style: none;
+      display: flex;
+      margin: 0 0 32px;
+      padding: 0;
+      position: relative;
+    }
+    .career-line::before {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; top: 7px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--border-light), var(--primary));
+    }
+    .career-line li { flex: 1; position: relative; padding-top: 24px; padding-right: 8px; }
+    .career-line li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0;
+      width: 16px; height: 16px;
+      border-radius: 50%;
+      background: var(--bg-white);
+      border: 3px solid var(--primary);
+    }
+    .career-line li:last-child::before { background: var(--primary); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2); }
+    .career-line .yr { display: block; font-weight: 700; color: var(--primary); font-size: 0.95rem; }
+    .career-line .what { display: block; font-size: 0.85rem; color: var(--text-medium); line-height: 1.4; }
+
+    details.more > summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 20px;
+      list-style: none;
+    }
+    details.more > summary::-webkit-details-marker { display: none; }
+    details.more > summary::before { content: '+ '; }
+    details.more[open] > summary::before { content: '\2212  '; }
+
+    @media (max-width: 768px) {
+      .evidence-grid { grid-template-columns: 1fr; }
+      .career-line { flex-direction: column; padding-left: 28px; }
+      .career-line::before { left: 7px; right: auto; top: 0; bottom: 0; width: 2px; height: auto; }
+      .career-line li { padding: 0 0 18px 0; }
+      .career-line li::before { left: -28px; top: 3px; }
+    }
+    @media print {
+      .evidence-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px !important; }
+      .career-line::before, .career-line li::before { background: #999 !important; }
+      details.more > summary { display: none; }
+    }
+
+    /* Focus areas */
+    .focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .focus-grid .item { margin-bottom: 0; }
+    .focus-grid .focus-sub { font-size: 0.9rem; color: var(--text-light); margin-bottom: 12px; line-height: 1.5; }
+    .focus-grid ul { padding-left: 18px; }
+    .focus-grid li { font-size: 0.92rem; color: var(--text-medium); line-height: 1.55; margin-bottom: 10px; }
+    @media (max-width: 900px) { .focus-grid { grid-template-columns: 1fr; } }
+    @media print { .focus-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; } }
+
+    /* Compact credentials */
+    .cred-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .cred { padding: 14px 20px; border-top: 1px solid var(--border-light); }
+    .cred:nth-child(-n+2) { border-top: none; }
+    .cred:nth-child(odd) { border-right: 1px solid var(--border-light); }
+    .cred strong { display: block; font-size: 0.98rem; font-weight: 600; color: var(--text-dark); }
+    .cred span { display: block; font-size: 0.88rem; color: var(--text-light); margin-top: 2px; }
+    .cred-list.single { grid-template-columns: 1fr; }
+    .cred-list.single .cred, .cred-list.single .cred:nth-child(odd) { border-right: none; border-top: 1px solid var(--border-light); }
+    .cred-list.single .cred:first-child { border-top: none; }
+    .cred strong a { font-weight: 600; }
+    @media (max-width: 768px) {
+      .cred-list { grid-template-columns: 1fr; }
+      .cred, .cred:nth-child(odd) { border-right: none; border-top: 1px solid var(--border-light); }
+      .cred:first-child { border-top: none; }
+    }
+    @media print { .cred-list { border: 1px solid #ccc !important; } .cred { border-color: #ddd !important; } }
   </style>
+  <noscript><style>section { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="sticky-nav" id="stickyNav">
+    <span class="nav-name">Hanjin Hu</span>
+    <a href="#about">About</a>
+    <a href="#focus">Focus</a>
+    <a href="#experience">Career</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+    <button class="dark-toggle" id="navDarkToggle" aria-label="Toggle dark mode">
+      <i class="fas fa-moon"></i>
+    </button>
+  </nav>
+
+  <header>
+    <button class="header-dark-toggle" id="headerDarkToggle" aria-label="Toggle dark mode">
+      <i class="fas fa-moon"></i>
+    </button>
+    <div class="header-bg">
+      <img class="avatar" src="images/hanjin-hu.jpg" alt="Hanjin Hu headshot" width="160" height="160" />
+      <div class="header-content">
+        <h1>Hanjin Hu, Ph.D., P.E.</h1>
+        <p class="title">Technical Manager, Michael Baker International</p>
+        <p class="current">Bridge engineer and developer: digital delivery (IFC, IDS, openBIM) and AI in AEC</p>
+        <div class="links">
+          <a class="cta" href="mailto:hanjin.hu@hotmail.com">
+            <i class="fas fa-envelope"></i> Email me
+          </a>
+          <a href="https://www.linkedin.com/in/hanjinhu" target="_blank">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="resume/hanjin-hu-resume.pdf" target="_blank">
+            <i class="fas fa-file-lines"></i> Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am a bridge engineer who writes code. For 15+ years I have worked where bridge engineering meets software: building the tools engineers use and helping owners move from drawings to data. Today at Michael Baker International I lead digital delivery and AI work for bridges. I am a member of the buildingSMART USA Technical Committee, and I was a developer on AASHTOWare BrDR, including its finite element analysis engine and design modules. My Ph.D. at the University at Buffalo was on bridge information modeling and IFC data exchange. I am happy to connect with DOTs, researchers and builders working on the same problems.
+      </p>
+    </section>
+
+    <section id="focus">
+      <h2>Focus Areas</h2>
+      <div class="focus-grid">
+        <div class="item">
+          <strong>Digital delivery and openBIM</strong>
+          <p class="focus-sub">Moving DOTs from drawings to data.</p>
+          <ul>
+            <li>PennDOT ADCMS digital delivery pilot: the first MALD project in U.S. infrastructure, with IFC models as the legal deliverable and IFC and IDS workflows and validation.</li>
+            <li>FHWA pooled fund research on BIM for bridges and BIM for infrastructure.</li>
+            <li>Member of the <a href="https://www.buildingsmart.us/technical-committee" target="_blank">buildingSMART USA Technical Committee</a>, which works on openBIM and IFC standards.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <strong>AI in AEC</strong>
+          <p class="focus-sub">Using AI where it is strong, and code where it must be exact.</p>
+          <ul>
+            <li>Bridge AI prototype: turns 2D bridge plans into 3D IFC models. A vision model reads plan sheets into structured data, and deterministic code writes schema valid IFC.</li>
+            <li>MCP experiments that let AI assistants drive IFC, Revit and Rhino modeling tools.</li>
+            <li>Prototype AI agents for repetitive bridge engineering tasks.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <strong>Automation</strong>
+          <p class="focus-sub">Fewer clicks between bridge data and bridge software.</p>
+          <ul>
+            <li>Developer on AASHTOWare BrDR, 2014 to 2023: finite element engine, IFC import and export, analysis about 80% faster.</li>
+            <li>Now automating BrDR load rating setup for several state DOTs by loading bridge data from spreadsheets.</li>
+            <li>Automation for AASHTOWare BrM through the AASHTOWare OpenAPI.</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="experience">
+      <h2>Career</h2>
+      <ol class="career-line">
+        <li><span class="yr">2004</span><span class="what">Structural engineer, Shenzhen</span></li>
+        <li><span class="yr">2008</span><span class="what">Ph.D. research on bridge information modeling, Buffalo</span></li>
+        <li><span class="yr">2014</span><span class="what">BrDR developer, Michael Baker</span></li>
+        <li><span class="yr">2018</span><span class="what">Senior developer, IFC and cloud re-architecture</span></li>
+        <li><span class="yr">2023</span><span class="what">Climate risk and digital twins, PwC</span></li>
+        <li><span class="yr">2024</span><span class="what">Technical Manager, digital delivery and AI, Michael Baker</span></li>
+      </ol>
+      <details class="more" id="fullCareer">
+        <summary>Full work experience</summary>
+      <div class="timeline">
+        <div class="item">
+          <strong>Technical Manager</strong> — Michael Baker International<br />
+          <span class="exp-date">Nov 2024 – Present, Pittsburgh, PA</span><br />
+          Lead digital delivery and AI work for bridges, from openBIM and IFC model delivery for DOTs to automating engineering workflows. Delivered IFC models as the legal deliverable (MALD) for PennDOT, the first in U.S. infrastructure. Support the PennDOT ADCMS digital delivery program with IFC and IDS workflows and validation. Contribute to FHWA pooled fund research on BIM for bridges and BIM for infrastructure. Build AASHTOWare BrDR automation for DOT load rating and prototype AI agents for repetitive bridge engineering tasks.
+        </div>
+        <div class="item">
+          <strong>Technical Manager - Climate Risk Modeling</strong> — PwC<br />
+          <span class="exp-date">Sep 2023 – Oct 2024, Pittsburgh, PA</span><br />
+          Built climate risk analytics and digital twins for infrastructure, supply chain and utility networks. Modeled supply chain networks as knowledge graphs, used graph algorithms to assess resilience and find critical nodes, and assessed climate risk for seaports, airports and train stations using ArcGIS Knowledge and ArcGIS Network Analyst.
+        </div>
+        <div class="item">
+          <strong>Technical Manager – Software – Infrastructure</strong> — Michael Baker International<br />
+          <span class="exp-date">May 2023 – Sep 2023, Pittsburgh, PA</span><br />
+          Led software architecture and development for bridge engineering applications used by FHWA and state DOTs. Designed cloud-based architecture on AWS and Azure, built REST APIs for data exchange between bridge software products, and led code reviews.
+        </div>
+        <div class="item">
+          <strong>Senior Software Engineer – Bridge</strong> — Michael Baker International<br />
+          <span class="exp-date">Jan 2018 – Apr 2023, Pittsburgh, PA</span><br />
+          Senior developer on AASHTOWare BrDR, the bridge design and load rating software used by 40+ state DOTs. Developed BrDR's IFC import/export and a cross-product data exchange tool, led an object-oriented re-architecture to prepare BrDR for the cloud, and cut analysis time about 80% with multithreading and async programming. Performed and reviewed load ratings for 30+ bridges for SCDOT.
+        </div>
+        <div class="item">
+          <strong>Software Engineer – Bridge</strong> — Michael Baker International<br />
+          <span class="exp-date">Feb 2014 – Dec 2017, Pittsburgh, PA</span><br />
+          Developer on AASHTOWare BrDR: the 3D nonlinear finite element analysis engine (C++, C#, .NET) and analysis and design modules for steel trusses, steel girders, concrete girders and floor systems.
+        </div>
+        <div class="item">
+          <strong>Co-Principal Investigator</strong> — NCHRP 20-07 Task 377, Standardized Format for Bridge and Structure Information Models<br />
+          <span class="exp-date">Sep 2015 – Dec 2016</span><br />
+          Delivered the BIM implementation roadmap and action items for the AASHTO T-19 software committee. The research led T-19 to develop an IFC-based standard for bridges, launching pooled fund TPF-5(372).
+        </div>
+        <div class="item">
+          <strong>Research Project Assistant</strong> — University at Buffalo<br />
+          <span class="exp-date">Jan 2008 – Jan 2014, Buffalo, NY</span><br />
+          Created BIM models for bridges, developed data exchange protocols, and conducted seismic design and analysis for highway bridges.
+        </div>
+        <div class="item">
+          <strong>Bridge Engineer (Intern)</strong> — New York State Department of Transportation<br />
+          <span class="exp-date">Jul 2012 – Aug 2012, Buffalo, NY</span><br />
+          Analyzed and designed highway bridges, performed load ratings, and created 3D bridge models for visualization and contract drawings.
+        </div>
+        <div class="item">
+          <strong>Structural Engineer</strong> — Shenzhen Institute of Building Research<br />
+          <span class="exp-date">Jul 2004 – Apr 2007, Shenzhen, China</span><br />
+          Designed 20+ building projects, analyzed structures, produced design reports, and managed project schedules and cost estimates.
+        </div>
+      </div>
+      </details>
+    </section>
+
+    <section id="credentials">
+      <h2>Credentials & Certifications</h2>
+      <div class="cred-list">
+        <div class="cred"><strong>Professional Engineer (P.E.)</strong><span>PA, NH and SC, Civil/Structural</span></div>
+        <div class="cred"><strong>Bentley Accredited iTwin Developer</strong></div>
+        <div class="cred"><strong>Deep Learning Specialization</strong></div>
+        <div class="cred"><strong>Professional Scrum Master™ I (PSM I)</strong></div>
+        <div class="cred"><strong>Model Context Protocol</strong><span>Introduction, Advanced Topics, and agent skills</span></div>
+        <div class="cred"><strong>LEED Green Associate</strong></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="cred-list">
+        <div class="cred"><strong>Ph.D., Civil Engineering</strong><span>State University of New York at Buffalo, 2010 to 2014</span></div>
+        <div class="cred"><strong>M.S., Civil Engineering</strong><span>State University of New York at Buffalo, 2007 to 2010</span></div>
+        <div class="cred"><strong>B.Eng., Civil Engineering</strong><span>Tongji University, 2000 to 2004</span></div>
+        <div class="cred"><strong>Computer Science Program</strong><span>University of Illinois at Urbana-Champaign, 2017 to 2018</span></div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <div class="cred-list single">
+        <div class="cred"><strong><a href="https://doi.org/10.1016/j.autcon.2018.10.012" target="_blank">BIM for Transportation Infrastructure: Literature Review, Applications, Challenges, and Recommendations</a></strong><span>Automation in Construction, 2018</span></div>
+        <div class="cred"><strong><a href="https://doi.org/10.3141/2456-10" target="_blank">Development of Alignment-Based Parametric Data Exchange Schema for Bridge Geometry</a></strong><span>Transportation Research Record, 2014</span></div>
+        <div class="cred"><strong>BrIM for Project Delivery and the Life-Cycle: State of the Art</strong><span>Bridge Structures, 2009</span></div>
+        <div class="cred"><strong>Development of Concrete Bridge Data Schema for Interoperability</strong></div>
+        <div class="cred"><strong>Towards Standardizing Data Exchange For Precast Concrete Bridges</strong></div>
+        <div class="cred"><strong>Use of Bridge Information Modeling for Seismic Accelerated Bridge Construction</strong></div>
+      </div>
+    </section>
 
     <section id="contact">
       <h2>Contact</h2>
@@ -1149,9 +1239,6 @@
       </a>
       <a href="mailto:hanjin.hu@hotmail.com" aria-label="Email">
         <i class="fas fa-envelope"></i>
-      </a>
-      <a href="https://github.com/hanjinhu" target="_blank" aria-label="GitHub">
-        <i class="fab fa-github"></i>
       </a>
     </div>
     &copy; 2026 Hanjin Hu
@@ -1215,6 +1302,9 @@
     backToTop.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
+
+    // Open collapsed career detail when printing
+    window.addEventListener('beforeprint', () => { document.getElementById('fullCareer').open = true; });
 
     // Scroll-triggered section animations
     const allSections = document.querySelectorAll('section');
