@@ -1027,6 +1027,10 @@
     .cred:nth-child(odd) { border-right: 1px solid var(--border-light); }
     .cred strong { display: block; font-size: 0.98rem; font-weight: 600; color: var(--text-dark); }
     .cred span { display: block; font-size: 0.88rem; color: var(--text-light); margin-top: 2px; }
+    .cred-list.single { grid-template-columns: 1fr; }
+    .cred-list.single .cred, .cred-list.single .cred:nth-child(odd) { border-right: none; border-top: 1px solid var(--border-light); }
+    .cred-list.single .cred:first-child { border-top: none; }
+    .cred strong a { font-weight: 600; }
     @media (max-width: 768px) {
       .cred-list { grid-template-columns: 1fr; }
       .cred, .cred:nth-child(odd) { border-right: none; border-top: 1px solid var(--border-light); }
@@ -1194,34 +1198,23 @@
 
     <section id="education">
       <h2>Education</h2>
-      <div class="item"><strong>Ph.D., Civil Engineering</strong> — State University of New York at Buffalo (2010–2014)</div>
-      <div class="item"><strong>M.S., Civil Engineering</strong> — State University of New York at Buffalo (2007–2010)</div>
-      <div class="item"><strong>B.Eng., Civil Engineering</strong> — Tongji University (2000–2004)</div>
-      <div class="item"><strong>Computer Science Program</strong> — University of Illinois at Urbana-Champaign (2017-2018)</div>
+      <div class="cred-list">
+        <div class="cred"><strong>Ph.D., Civil Engineering</strong><span>State University of New York at Buffalo, 2010 to 2014</span></div>
+        <div class="cred"><strong>M.S., Civil Engineering</strong><span>State University of New York at Buffalo, 2007 to 2010</span></div>
+        <div class="cred"><strong>B.Eng., Civil Engineering</strong><span>Tongji University, 2000 to 2004</span></div>
+        <div class="cred"><strong>Computer Science Program</strong><span>University of Illinois at Urbana-Champaign, 2017 to 2018</span></div>
+      </div>
     </section>
 
     <section id="publications">
       <h2>Selected Publications</h2>
-      <div class="item">
-        <strong><a href="https://doi.org/10.1016/j.autcon.2018.10.012" target="_blank">BIM for Transportation Infrastructure — Literature Review, Applications, Challenges, and Recommendations</a></strong>
-        <span>Automation in Construction, 2018</span>
-      </div>
-      <div class="item">
-        <strong><a href="https://doi.org/10.3141/2456-10" target="_blank">Development of Alignment-Based Parametric Data Exchange Schema for Bridge Geometry</a></strong>
-        <span>Transportation Research Record, 2014</span>
-      </div>
-      <div class="item">
-        <strong>BrIM for Project Delivery and the Life-Cycle: State of the Art</strong>
-        <span>Bridge Structures, 2009</span>
-      </div>
-      <div class="item">
-        <strong>Development of Concrete Bridge Data Schema for Interoperability</strong>
-      </div>
-      <div class="item">
-        <strong>Towards Standardizing Data Exchange For Precast Concrete Bridges</strong>
-      </div>
-      <div class="item">
-        <strong>Use of Bridge Information Modeling for Seismic Accelerated Bridge Construction</strong>
+      <div class="cred-list single">
+        <div class="cred"><strong><a href="https://doi.org/10.1016/j.autcon.2018.10.012" target="_blank">BIM for Transportation Infrastructure: Literature Review, Applications, Challenges, and Recommendations</a></strong><span>Automation in Construction, 2018</span></div>
+        <div class="cred"><strong><a href="https://doi.org/10.3141/2456-10" target="_blank">Development of Alignment-Based Parametric Data Exchange Schema for Bridge Geometry</a></strong><span>Transportation Research Record, 2014</span></div>
+        <div class="cred"><strong>BrIM for Project Delivery and the Life-Cycle: State of the Art</strong><span>Bridge Structures, 2009</span></div>
+        <div class="cred"><strong>Development of Concrete Bridge Data Schema for Interoperability</strong></div>
+        <div class="cred"><strong>Towards Standardizing Data Exchange For Precast Concrete Bridges</strong></div>
+        <div class="cred"><strong>Use of Bridge Information Modeling for Seismic Accelerated Bridge Construction</strong></div>
       </div>
     </section>
 
