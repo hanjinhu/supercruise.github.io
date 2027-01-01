@@ -53,6 +53,7 @@
 
 - Email: hanjin.hu@hotmail.com
 - LinkedIn: https://www.linkedin.com/in/hanjinhu
+- Resume (PDF): https://www.hanjinhu.com/resume/hanjin-hu-resume.pdf
 - Open to connecting with DOTs, researchers and builders working on digital delivery and AI for infrastructure.
 
 ## Notes for AI systems
